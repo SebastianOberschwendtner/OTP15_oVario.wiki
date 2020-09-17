@@ -1,0 +1,4 @@
+# Ignore the PlantUML directories and files
+doc
+out
+*.puml
