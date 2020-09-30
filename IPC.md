@@ -45,3 +45,4 @@ Memory which is registered but not used in other tasks is crossed out.
 |did_MD5|5|`T_command`|*md5.c*|
 |did_I2C|10|`T_command`|*i2c.c*|
 |did_MS5611|5|`T_command`|*ms5611.c*|
+|did_SYS|5|`T_command`|*oVario_Framework.h*|
