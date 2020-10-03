@@ -27,7 +27,7 @@
 ![Measured_Timing_Task.png](img/Measured_Timing_Task.png)
 
 ### Timing with Buses:
-![Measured_Timing_Bus.png](img/Measured_Timing_Task.png)
+![Measured_Timing_Bus.png](img/Measured_Timing_Bus.png)
 
 # Task Specification
 ## *ms5611_task*
