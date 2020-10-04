@@ -1,6 +1,11 @@
 **Content:**
 
-[[_TOC_]]
+- [Task Overview](#task-overview)
+- [Measured Timing](#measured-timing)
+    - [Timing of Task Groups](#timing-of-task-groups)
+    - [Timing with Buses](#timing-with-buses)
+- [Task Specification](#task-specification)
+    - [*ms5611_task*](#ms5611_task)
 
 ---
 

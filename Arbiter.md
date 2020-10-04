@@ -37,17 +37,19 @@ Every command also returns a **return-value**, which can be accessed by the call
 
 The call type of every command is specified in the **comment header** of the command. It tells you the type and number of arguments and defines the **return-value**. Here you can see an example header:
 ```c
-/***********************************************************
- * Set the state of a cluster, writing the FAT.
+/**
+ ***********************************************************
+ * @brief Set the state of a cluster, writing the FAT.
  ***********************************************************
  *  
- * Argument[0]:	unsigned long	l_cluster
- * Argument[1]:	unsigned long	l_state
- * Argument[2]: unsigned long*	l_databuffer
- * Return:		none
+ * @param l_cluster Number of cluster which should be updated.
+ * @param l_state New state of the cluster
+ * @param l_databuffer Buffer for data.
+ * @return none
  * 
- * call-by-value, nargs = 3
- ***********************************************************/
+ * @details call-by-value, nargs = 3
+ ***********************************************************
+ */
 ```
 The command has 3 arguments. *Argument[2]* is a pointer, to be more precise it is the **actual address** of where the pointer is pointing to. It gets a bit tricky when passing pointers via call-by-value, but it is managable. :wink:
 
