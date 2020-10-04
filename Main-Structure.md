@@ -21,7 +21,7 @@ The *activity diagram* of the main function looks like that:
 - During the *main loop* the task groups are executed according to the schedule. There are currently **three** task groups active. The order in the *main loop* defines the **priority** of the task groups. </br> &rarr; First one takes the highest priority.
 
 # Configuration
-The specific configuration for your actual hardware is done in [oVario_Framework.h](../../blob/VSCode/include/oVario_Framework.h). You can set these values:
+The specific configuration for your actual hardware is done in [oVario_Framework.h](../blob/VSCode/include/oVario_Framework.h). You can set these values:
 - **SDIO_4WIRE**: Whether to use the 4-wire mode of the SD-Card.
 - **SOFTSWITCH**: Whether the *soft switch* is installed in your model.
 
