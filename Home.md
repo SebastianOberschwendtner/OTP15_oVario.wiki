@@ -12,8 +12,8 @@
 ## [Home](home)
 ### Software Framework
 1. [Main Structure](main-structure)
-2. [Scheduler](scheduler)
-3. [Arbiter](arbiter)
+2. [Arbiter](arbiter)
+3. [Scheduler](scheduler)
 4. [IPC](ipc)
 5. [Timing of the Tasks](timing)
 6. [Overview of Interrupts](interrupts)
